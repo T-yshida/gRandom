@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="登録したキャラクターからランダムに4人を選ぶツール">
+    <title>Party Randomizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="app">
+        <header class="hero">
+            <p class="eyebrow">PARTY RANDOMIZER</p>
+            <h1>今日のメンバーは<br><span>この4人。</span></h1>
+            <p class="lead">登録したキャラクターから、重複なしでランダムに選出します。</p>
+        </header>
+
+        <section class="party" aria-label="選ばれたキャラクター">
+            <div id="character-list" class="character-list" aria-live="polite"></div>
+        </section>
+
+        <div class="actions">
+            <button id="draw-button" class="draw-button" type="button">
+                <span class="button-icon" aria-hidden="true">✦</span>
+                <span>4人を選ぶ</span>
+            </button>
+            <p id="status" class="status"></p>
+        </div>
+    </main>
+
+    <footer>Made for your next adventure.</footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
